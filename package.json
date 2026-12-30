@@ -1,0 +1,35 @@
+{
+  "name": "filtrazap-mcp-server",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) Server for FiltraZap Cloud (https://filtrazap.top) — Validate WhatsApp phone numbers in real time without QR Code or SIM ban risk, and normalize E.164/+55 phone lists inside Claude, Cursor, Windsurf, and AI agents.",
+  "main": "bin/filtrazap-mcp.js",
+  "bin": {
+    "filtrazap-mcp": "./bin/filtrazap-mcp.js"
+  },
+  "scripts": {
+    "start": "node ./bin/filtrazap-mcp.js",
+    "test": "node --check ./bin/filtrazap-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "whatsapp",
+    "whatsapp-validator",
+    "validador-whatsapp",
+    "filtrazap",
+    "n8n",
+    "phone-validation",
+    "e164",
+    "meta-error-131026"
+  ],
+  "homepage": "https://filtrazap.top/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/filtrazapoficial-lang/filtrazap-mcp-server.git"
+  },
+  "author": "FiltraZap Cloud (https://filtrazap.top)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
